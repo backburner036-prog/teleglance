@@ -71,3 +71,5 @@ flicker-free updates, 60 s background refresh.
 - `DEMO-SCRIPT.md` — ≤3 min video demo plan
 - `SUBMISSION.md` — submit checklist + exact DoraHacks steps
 - `BUILD-NOTES.md` — what is done, what is blocked, exact commands
+
+Docs: [Architecture](docs/ARCHITECTURE.md) · [FAQ](FAQ.md) · [AGENTS.md](AGENTS.md) · [CHANGELOG](CHANGELOG.md)
