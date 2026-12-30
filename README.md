@@ -1,5 +1,8 @@
 # TeleGlance — Even Realities G2 Hackathon (DoraHacks)
 
+**Docs:** [FAQ](FAQ.md) · [AGENTS.md](AGENTS.md) · [CHANGELOG](CHANGELOG.md)
+
+
 **Telegram glance + crypto watchlist for Even G2 smart glasses.**
 Tap to cycle screens, double-tap to exit. Built with the free Even Hub
 simulator — no glasses needed.
